@@ -4,7 +4,7 @@ export const leadershipPeople = [
   {
     slug: "founder",
     name: "Rokeya Samanta Ruhee",
-    role: "Co-Founder, CEO & AI/ML Specialist",
+    role: "Co-Founder & AI/ML Specialist",
     type: "Co-Founder",
     image: "/founders/founder-01.jpg",
     icon: "ShieldCheck",
