@@ -1,0 +1,3 @@
+import LegalPage from "@/components/LegalPage";
+export const metadata={title:"Privacy"};
+export default function Page(){return <LegalPage eyebrow="Trust" title="Privacy Notice" intro="This is the static Team DRSA portfolio." sections={[{title:"Portfolio",body:"This edition does not provide contact forms, accounts or application-managed analytics, and does not store inquiries."},{title:"Hosting and third parties",body:"The hosting provider may process standard access logs. Phone, WhatsApp and LinkedIn links use external services subject to their own privacy practices."},{title:"Contact",body:"Use the contact channels listed on the portfolio to ask a privacy question."}]} />}
