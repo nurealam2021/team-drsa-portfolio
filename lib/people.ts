@@ -98,7 +98,7 @@ export const leadershipPeople = [
     name: "Md. Nur-E-Alam",
     role: "Co-Founder & Network Infrastructure and Software Engineering Lead",
     type: "Co-Founder",
-    image: "/team/co-founder-03.jpg",
+    image: "/team/nur-e-alam.jpg",
     icon: "Network",
     summary: "Leads network infrastructure, cybersecurity, enterprise software architecture, custom application development, API platforms, automation, and secure enterprise connectivity.",
     professionalFocus: [
