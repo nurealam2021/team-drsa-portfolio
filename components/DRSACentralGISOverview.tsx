@@ -36,7 +36,7 @@ export default function DRSACentralGISOverview() {
       <div className="rounded-2xl border border-red-900/50
                       bg-red-950/20 p-6">
         <h3 className="text-3xl font-bold text-white">
-          🚀 DRSA Central GIS
+          DRSA Central GIS
         </h3>
 
         <p className="mt-2 font-semibold text-red-400">
